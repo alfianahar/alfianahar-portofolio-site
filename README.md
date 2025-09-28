@@ -1,26 +1,22 @@
-<h1 align="center">My Portofolio Site</h1>
+<h1 align="center">PORTOFOLIO SITE - VERSION 2</h1>
 
-<p align="center">This is my portofolio site and bio page... <br />
-Every update of my projets or experience will written here</p>
-<a align="center" href="https://alfianahar.com" target="_blank"> My Bio Page </a>
+<p align="center">This is my portofolio site for version 2 <br />
+Every update of my projets or experience will written here, and link to my site is below here</p>
+<a align="center" href="https://alfianahar.com" target="_blank"> My Page </a>
 
 ## Built With
 
-- Next.js
+- Next.js 13 (experimental app :interrobang:)
 - Tailwind CSS
-- BoxIcons
-- Swiper.js (for bio page)
-- Vercel
+- _Still thinking lol_ :rofl:
 
 ## Roadmap
 
-1. [x] Bio Page for every socmed
-2. [ ] Main Page
-    - [x] Footer (maybe need improvement)
-    - [x] Hero Section
-    - [ ] About Section
-    - [ ] Project Section
-- [x] Domain
+1. [x] Testing Next 13 (**_atleast almost cover all test from nextjs beta_** :dash:)
+2. [ ] Testing module and component (**_design in figma_** :dash:)
+3. [ ] Design (**_design in figma_** :dash:)
+4. [ ] Code (**_code after every section or component designed in figma_** :dash:)
+5. [x] Domain (old page using next 12 and plain front page design :nauseated_face:)
 
 ## Author
 
@@ -28,7 +24,7 @@ Every update of my projets or experience will written here</p>
 
 - [Profile](https://github.com/alfianahar "Alfian Nahar")
 - [Email](mailto:alfian.aswinda@gmail.com? "Hi!")
-- [Website](https://alfianahar.com/bio "Welcome")
+- [Website](https://alfianahar.com/bio "Welcome") (old page using next 12)
 
 ### 🤝 Support
 
